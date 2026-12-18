@@ -3,8 +3,9 @@
 A 2D platformer built in **Unity** where a knight fights through dungeon levels, dodges deadly saw traps, battles dragons, and races to the checkpoint flag.
 
 ## Screenshots
-<img width="1917" height="1078" alt="Screenshot 2026-12-19 011505" src="https://github.com/user-attachments/assets/dc78d539-9dfa-48e8-bf21-9a55aa73e1f6" />
-<img width="1917" height="1078" alt="Screenshot 2026-12-19 011604" src="https://github.com/user-attachments/assets/520d967c-9bdd-4f4a-95ed-78555da9a891" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-19 011505" src="https://github.com/user-attachments/assets/195a1393-8fc2-49d9-9004-b0f4a73c3f57" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-19 011604" src="https://github.com/user-attachments/assets/517a7e27-06f2-47c3-9ba6-7de9cc35c9e5" />
+
 
  
 
